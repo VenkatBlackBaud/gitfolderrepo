@@ -1,0 +1,10 @@
+pipeline:
+  agent: any
+  stages:
+    - stage: Build
+      steps:
+        - run: echo "Building app"
+
+    - stage: Test
+      steps:
+        - run: echo "Running tests"
